@@ -6,7 +6,7 @@
 // @author       EnterOFF
 // @match        https://hlamer.ru/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=hlamer.ru
-// @grant        GM_xmlhttpRequest
+// @grant        none
 // ==/UserScript==
 
 (function() {
